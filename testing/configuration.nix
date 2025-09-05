@@ -14,7 +14,7 @@
     };
   };
   users.users.root.openssh.authorizedKeys.keys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB0gmugJVSXU+Eote8ExBOd+UE2LDVlVz8jlXKfPsj9z amy@clairo"
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJHdrALH2wGcvwOCKGwZobNs387aHt2JWvn2tHNjBIo2 amy@clairo"
   ];
   environment.systemPackages = with pkgs; [
     lolcat
